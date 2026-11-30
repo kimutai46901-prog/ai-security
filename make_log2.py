@@ -1,5 +1,5 @@
 import random
-random.seed(7)
+random.seed(8)
 
 lines = []   # each item = (time in seconds, log text)
 
