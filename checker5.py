@@ -2,7 +2,7 @@ THRESHOLD = 3
 failures = {}   # key = (ip, minute), value = number of failures
 critical = set()
 
-with open("big_auth.log") as f:
+with open("test_log.txt") as f:
     for line in f:
         if not line.strip():
             continue
